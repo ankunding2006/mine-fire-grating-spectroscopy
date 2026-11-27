@@ -1,0 +1,131 @@
+{
+  "project_meta": {
+    "title": "矿井火灾标志气体光栅光谱识别与环境漂移仿真研究",
+    "author": "肖弋洋",
+    "student_id": "04242912",
+    "group": "第29组（独立完成）",
+    "advisor": "黄志敏",
+    "course": "大学物理2（周三周五班）课外思考及知识拓展"
+  },
+  "spectral_band": {
+    "name": "NIR Short-Wave Mine Fire Band",
+    "lambda_min_nm": 1550.0,
+    "lambda_max_nm": 1680.0,
+    "lambda_center_nm": 1615.0,
+    "wavenumber_min_cm1": 5952.38,
+    "wavenumber_max_cm1": 6451.61,
+    "rationale": "Simultaneously covers CO (3<-0 overtone ~1568 nm), C2H4 (nu5+nu9 Q-branch ~1625 nm), and CH4 (2nu3 ~1651/1653.7 nm); stays within Ciddor (1996) validity (230-1690 nm), standard InGaAs cutoff (1700 nm), and silica fiber low-loss window (0.8-1.7 um) aligned with CUMT optical sensing systems."
+  },
+  "gases": {
+    "CO": {
+      "role": "target_fire_indicator",
+      "peak_wavelength_nm": 1568.037,
+      "secondary_peaks_nm": [1567.324, 1568.775, 1566.642],
+      "peak_cross_section_cm2_mol": 1.160e-22,
+      "relative_strength_vs_CH4_peak": 0.00629,
+      "alarm_threshold_ppm": 24.0,
+      "alarm_standard": "《煤矿安全规程》(2025修订) / AQ 2031-2011 (<= 24 ppm)",
+      "sim_range_ppm": [0.0, 100.0],
+      "nominal_fire_ppm": 24.0,
+      "source": "HITRAN2020/2024 via HAPI v1.3.0 (T=296 K, P=1 atm, 190 lines)"
+    },
+    "C2H4": {
+      "role": "target_fire_indicator",
+      "peak_wavelength_nm": 1625.000,
+      "band_range_nm": [1610.0, 1660.0],
+      "peak_cross_section_cm2_mol": 1.800e-21,
+      "relative_strength_vs_CH4_peak": 0.0976,
+      "alarm_threshold_ppm": 10.0,
+      "alarm_standard": "《煤矿安全规程》第278条封闭火区强制必测；科研预警阈值取 10 ppm",
+      "sim_range_ppm": [0.0, 50.0],
+      "nominal_fire_ppm": 15.0,
+      "model_note": "HITRAN LBL lacks C2H4 > 3242 cm-1; nu5+nu9 P/Q/R band parameterized around 1625.0 nm (6153.8 cm-1) based on Cambridge/HAL (hal-04771946) spectral structure",
+      "q_branch_sigma_nm": 0.90,
+      "p_branch_center_nm": 1630.5,
+      "r_branch_center_nm": 1619.5
+    },
+    "CH4": {
+      "role": "background_interferent",
+      "peak_wavelength_nm": 1650.958,
+      "secondary_peaks_nm": [1645.565, 1653.729, 1628.073],
+      "peak_cross_section_cm2_mol": 1.844e-20,
+      "interference_near_C2H4_cm2_mol": 9.864e-22,
+      "relative_strength_vs_CH4_peak": 1.0,
+      "typical_mine_ppm": 5000.0,
+      "sim_range_ppm": [0.0, 10000.0],
+      "source": "HITRAN2020/2024 via HAPI v1.3.0 (T=296 K, P=1 atm, 12629 lines)"
+    },
+    "H2O": {
+      "role": "background_interferent",
+      "peak_wavelength_nm": 1675.494,
+      "interference_near_CO_nm": 1566.092,
+      "interference_near_CO_cm2_mol": 8.017e-25,
+      "interference_near_C2H4_nm": 1625.123,
+      "peak_cross_section_cm2_mol": 6.299e-24,
+      "relative_strength_vs_CH4_peak": 0.000342,
+      "source": "HITRAN2020/2024 via HAPI v1.3.0 (T=296 K, P=1 atm, 3548 lines)"
+    }
+  },
+  "optical_system": {
+    "configuration": "Crossed Czerny-Turner",
+    "groove_density_l_mm": 600.0,
+    "grating_period_d0_um": 1.6666666666666667,
+    "grating_period_d0_nm": 1666.6666666666667,
+    "baseline_grating_width_W_mm": 25.0,
+    "baseline_grooves_N": 15000,
+    "diffraction_order_m": 1,
+    "incidence_angle_deg": 15.0,
+    "focal_length_f_mm": 100.0,
+    "f_number": 4.0,
+    "slit_width_um": 25.0,
+    "detector_type": "512-pixel InGaAs linear array (TE-cooled)",
+    "detector_pixels": 512,
+    "pixel_pitch_um": 25.0,
+    "detector_length_mm": 12.8,
+    "multipass_cell_length_m": 20.0,
+    "N_comparison_levels": [1200, 4500, 15000]
+  },
+  "substrates_cte_per_K": {
+    "Al_6061_T6": {
+      "name_zh": "6061-T6铝合金",
+      "cte_1e_6": 23.6,
+      "cte": 2.36e-05,
+      "source": "ASM / MatWeb (20-100 C)"
+    },
+    "N_BK7": {
+      "name_zh": "N-BK7硼硅玻璃",
+      "cte_1e_6": 7.1,
+      "cte": 7.1e-06,
+      "source": "Fundamentals of Optomechanics / SCHOTT N-BK7"
+    },
+    "Fused_Silica": {
+      "name_zh": "熔融石英 (Corning 7980)",
+      "cte_1e_6": 0.52,
+      "cte": 5.2e-07,
+      "source": "Corning HPFS 7980 Datasheet (5-35 C)"
+    },
+    "ZERODUR_Class1": {
+      "name_zh": "SCHOTT ZERODUR微晶玻璃(参考)",
+      "cte_1e_6": 0.05,
+      "cte": 5.0e-08,
+      "source": "SCHOTT ZERODUR Class 1 upper limit"
+    }
+  },
+  "environment": {
+    "T_ref_C": 20.0,
+    "RH_ref_pct": 40.0,
+    "P_atm_kPa": 101.325,
+    "P_atm_Pa": 101325.0,
+    "CO2_ppm": 450.0,
+    "T_range_C": [20.0, 60.0],
+    "T_core_mine_C": [20.0, 50.0],
+    "RH_range_pct": [40.0, 95.0],
+    "ciddor_valid_band_nm": [230.0, 1690.0],
+    "refractive_index_model": "Ciddor (1996) moist air equation"
+  },
+  "plotting": {
+    "dpi": 300,
+    "font_family_zh": ["Microsoft YaHei", "SimHei", "Noto Sans SC", "SimSun"],
+    "palette": ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#E69F00", "#56B4E9", "#332288"]
+  }
+}

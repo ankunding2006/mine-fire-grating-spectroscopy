@@ -1,0 +1,16 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw HITRAN download caches (auto-fetched by HAPI if needed; compact npz is kept)
+workspace/hitran_cache/
+workspace/hitran_data/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

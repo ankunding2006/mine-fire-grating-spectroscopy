@@ -1,0 +1,296 @@
+{
+  "grating_and_geometry": {
+    "configuration": "Crossed Czerny-Turner",
+    "groove_density_l_mm": 600.0,
+    "grating_period_d0_nm": 1666.666667,
+    "grating_period_d0_um": 1.666667,
+    "incidence_angle_deg": 15.0,
+    "focal_length_f_mm": 100.0,
+    "diffraction_order_k": 1,
+    "detector_pixels": 512,
+    "pixel_pitch_um": 25.0,
+    "detector_length_mm": 12.8,
+    "theta_center_1615nm_deg": 45.24964
+  },
+  "cutoff_and_order_overlap_analysis": {
+    "normal_incidence_k1_cutoff_nm": 1666.6667,
+    "normal_incidence_cutoff_explanation": "At theta_i = 0 deg, d*sin(theta_1) = lambda gives sin(theta_1) >= 1 for lambda >= d0 = 1666.667 nm. Near-1666 nm CH4 lines suffer extreme grazing dispersion (theta_1 -> 90 deg), while H2O (1675.494 nm, sin=1.0053) and the upper band (1666.67-1680 nm, sin=1.0080) are strictly evanescent.",
+    "oblique_incidence_k1_cutoff_nm": 2098.0317,
+    "oblique_incidence_k2_cutoff_nm": 1049.0159,
+    "inband_k2_sin_theta_range": [
+      1.60118,
+      1.75718
+    ],
+    "inband_k2_evanescent": true,
+    "k2_shortwave_overlap_band_nm": [
+      775.0,
+      840.0
+    ],
+    "k3_shortwave_overlap_band_nm": [
+      516.667,
+      560.0
+    ],
+    "free_spectral_range_k1_from_1550nm_range_nm": [
+      1550.0,
+      3100.0
+    ],
+    "free_spectral_range_k1_nm": 1550.0,
+    "free_spectral_range_k2_octave_nm": [
+      775.0,
+      1550.0
+    ],
+    "order_sorting_filter_min_cutoff_nm": 840.0,
+    "order_sorting_filter_recommended_nm": "LP >= 1100 nm (standard Si/InGaAs long-pass) or LP >= 1500 nm / BP 1550-1680 nm"
+  },
+  "detector_mapping_summary": {
+    "band_min_x_mm": -5.40069,
+    "band_max_x_mm": 5.71315,
+    "active_spectral_span_mm": 11.11384,
+    "band_min_pixel": 39.472,
+    "band_max_pixel": 484.026,
+    "active_pixel_span": 444.554,
+    "detector_utilization_pct": 86.83,
+    "left_margin_mm": 0.99931,
+    "right_margin_mm": 0.68685,
+    "left_margin_pixels": 39.97,
+    "right_margin_pixels": 27.47
+  },
+  "oblique_incidence_points": {
+    "Band_min": {
+      "wavelength_nm": 1550.0,
+      "sin_theta_k": 0.671181,
+      "evanescent": false,
+      "theta_k_deg": 42.15828,
+      "angular_dispersion_rad_per_nm": 0.000809395955,
+      "angular_dispersion_mrad_per_nm": 0.8094,
+      "angular_dispersion_deg_per_nm": 0.046375,
+      "reciprocal_linear_dispersion_nm_per_mm": 12.31896,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.307974,
+      "focal_plane_x_mm": -5.40069,
+      "pixel_index": 39.472,
+      "pixel_index_rounded": 39,
+      "within_detector": true,
+      "label": "1550 nm 波段下限"
+    },
+    "H2O_near_CO": {
+      "wavelength_nm": 1566.092,
+      "sin_theta_k": 0.680836,
+      "evanescent": false,
+      "theta_k_deg": 42.90902,
+      "angular_dispersion_rad_per_nm": 0.00081918448,
+      "angular_dispersion_mrad_per_nm": 0.81918,
+      "angular_dispersion_deg_per_nm": 0.046936,
+      "reciprocal_linear_dispersion_nm_per_mm": 12.1869,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.304673,
+      "focal_plane_x_mm": -4.08743,
+      "pixel_index": 92.003,
+      "pixel_index_rounded": 92,
+      "within_detector": true,
+      "label": "H2O 干扰线 (近CO)"
+    },
+    "CO_peak": {
+      "wavelength_nm": 1568.037,
+      "sin_theta_k": 0.682003,
+      "evanescent": false,
+      "theta_k_deg": 43.00038,
+      "angular_dispersion_rad_per_nm": 0.000820401492,
+      "angular_dispersion_mrad_per_nm": 0.8204,
+      "angular_dispersion_deg_per_nm": 0.047006,
+      "reciprocal_linear_dispersion_nm_per_mm": 12.17038,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.304259,
+      "focal_plane_x_mm": -3.92773,
+      "pixel_index": 98.391,
+      "pixel_index_rounded": 98,
+      "within_detector": true,
+      "label": "CO 3←0 主峰"
+    },
+    "Band_center": {
+      "wavelength_nm": 1615.0,
+      "sin_theta_k": 0.710181,
+      "evanescent": false,
+      "theta_k_deg": 45.24964,
+      "angular_dispersion_rad_per_nm": 0.000852249504,
+      "angular_dispersion_mrad_per_nm": 0.85225,
+      "angular_dispersion_deg_per_nm": 0.04883,
+      "reciprocal_linear_dispersion_nm_per_mm": 11.73365,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.293341,
+      "focal_plane_x_mm": 0.0,
+      "pixel_index": 255.5,
+      "pixel_index_rounded": 256,
+      "within_detector": true,
+      "label": "1615 nm 中心波长"
+    },
+    "C2H4_peak": {
+      "wavelength_nm": 1625.0,
+      "sin_theta_k": 0.716181,
+      "evanescent": false,
+      "theta_k_deg": 45.74007,
+      "angular_dispersion_rad_per_nm": 0.000859703993,
+      "angular_dispersion_mrad_per_nm": 0.8597,
+      "angular_dispersion_deg_per_nm": 0.049257,
+      "reciprocal_linear_dispersion_nm_per_mm": 11.63106,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.290776,
+      "focal_plane_x_mm": 0.85598,
+      "pixel_index": 289.739,
+      "pixel_index_rounded": 290,
+      "within_detector": true,
+      "label": "C2H4 ν5+ν9 Q支"
+    },
+    "CH4_peak1": {
+      "wavelength_nm": 1650.958,
+      "sin_theta_k": 0.731756,
+      "evanescent": false,
+      "theta_k_deg": 47.03379,
+      "angular_dispersion_rad_per_nm": 0.000880324369,
+      "angular_dispersion_mrad_per_nm": 0.88032,
+      "angular_dispersion_deg_per_nm": 0.050439,
+      "reciprocal_linear_dispersion_nm_per_mm": 11.34844,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.283711,
+      "focal_plane_x_mm": 3.11493,
+      "pixel_index": 380.097,
+      "pixel_index_rounded": 380,
+      "within_detector": true,
+      "label": "CH4 2ν3 主峰"
+    },
+    "CH4_peak2": {
+      "wavelength_nm": 1653.729,
+      "sin_theta_k": 0.733418,
+      "evanescent": false,
+      "theta_k_deg": 47.17374,
+      "angular_dispersion_rad_per_nm": 0.000882641683,
+      "angular_dispersion_mrad_per_nm": 0.88264,
+      "angular_dispersion_deg_per_nm": 0.050572,
+      "reciprocal_linear_dispersion_nm_per_mm": 11.31685,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.282921,
+      "focal_plane_x_mm": 3.35945,
+      "pixel_index": 389.878,
+      "pixel_index_rounded": 390,
+      "within_detector": true,
+      "label": "CH4 2ν3 次峰"
+    },
+    "H2O_peak": {
+      "wavelength_nm": 1675.494,
+      "sin_theta_k": 0.746477,
+      "evanescent": false,
+      "theta_k_deg": 48.28615,
+      "angular_dispersion_rad_per_nm": 0.000901698594,
+      "angular_dispersion_mrad_per_nm": 0.9017,
+      "angular_dispersion_deg_per_nm": 0.051664,
+      "reciprocal_linear_dispersion_nm_per_mm": 11.05906,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.276477,
+      "focal_plane_x_mm": 5.30468,
+      "pixel_index": 467.687,
+      "pixel_index_rounded": 468,
+      "within_detector": true,
+      "label": "H2O 1675 nm 峰"
+    },
+    "Band_max": {
+      "wavelength_nm": 1680.0,
+      "sin_theta_k": 0.749181,
+      "evanescent": false,
+      "theta_k_deg": 48.51948,
+      "angular_dispersion_rad_per_nm": 0.000905844445,
+      "angular_dispersion_mrad_per_nm": 0.90584,
+      "angular_dispersion_deg_per_nm": 0.051901,
+      "reciprocal_linear_dispersion_nm_per_mm": 11.00351,
+      "reciprocal_linear_dispersion_nm_per_pixel": 0.275088,
+      "focal_plane_x_mm": 5.71315,
+      "pixel_index": 484.026,
+      "pixel_index_rounded": 484,
+      "within_detector": true,
+      "label": "1680 nm 波段上限"
+    }
+  },
+  "normal_incidence_comparison": {
+    "Band_min": {
+      "wavelength_nm": 1550.0,
+      "sin_theta_k": 0.93,
+      "evanescent": false,
+      "theta_k_deg": 68.43481,
+      "angular_dispersion_mrad_per_nm": 1.63239,
+      "angular_dispersion_deg_per_nm": 0.093529,
+      "note": "Propagating",
+      "label": "1550 nm 波段下限"
+    },
+    "H2O_near_CO": {
+      "wavelength_nm": 1566.092,
+      "sin_theta_k": 0.939655,
+      "evanescent": false,
+      "theta_k_deg": 69.99373,
+      "angular_dispersion_mrad_per_nm": 1.75376,
+      "angular_dispersion_deg_per_nm": 0.100483,
+      "note": "Propagating",
+      "label": "H2O 干扰线 (近CO)"
+    },
+    "CO_peak": {
+      "wavelength_nm": 1568.037,
+      "sin_theta_k": 0.940822,
+      "evanescent": false,
+      "theta_k_deg": 70.1901,
+      "angular_dispersion_mrad_per_nm": 1.77043,
+      "angular_dispersion_deg_per_nm": 0.101438,
+      "note": "Propagating",
+      "label": "CO 3←0 主峰"
+    },
+    "Band_center": {
+      "wavelength_nm": 1615.0,
+      "sin_theta_k": 0.969,
+      "evanescent": false,
+      "theta_k_deg": 75.69635,
+      "angular_dispersion_mrad_per_nm": 2.42855,
+      "angular_dispersion_deg_per_nm": 0.139146,
+      "note": "Propagating",
+      "label": "1615 nm 中心波长"
+    },
+    "C2H4_peak": {
+      "wavelength_nm": 1625.0,
+      "sin_theta_k": 0.975,
+      "evanescent": false,
+      "theta_k_deg": 77.16143,
+      "angular_dispersion_mrad_per_nm": 2.70021,
+      "angular_dispersion_deg_per_nm": 0.154711,
+      "note": "Propagating",
+      "label": "C2H4 ν5+ν9 Q支"
+    },
+    "CH4_peak1": {
+      "wavelength_nm": 1650.958,
+      "sin_theta_k": 0.990575,
+      "evanescent": false,
+      "theta_k_deg": 82.12728,
+      "angular_dispersion_mrad_per_nm": 4.38043,
+      "angular_dispersion_deg_per_nm": 0.25098,
+      "note": "Near-grazing (>80 deg), severe nonlinearity",
+      "label": "CH4 2ν3 主峰"
+    },
+    "CH4_peak2": {
+      "wavelength_nm": 1653.729,
+      "sin_theta_k": 0.992237,
+      "evanescent": false,
+      "theta_k_deg": 82.85631,
+      "angular_dispersion_mrad_per_nm": 4.82478,
+      "angular_dispersion_deg_per_nm": 0.276439,
+      "note": "Near-grazing (>80 deg), severe nonlinearity",
+      "label": "CH4 2ν3 次峰"
+    },
+    "H2O_peak": {
+      "wavelength_nm": 1675.494,
+      "sin_theta_k": 1.005296,
+      "evanescent": true,
+      "theta_k_deg": null,
+      "angular_dispersion_mrad_per_nm": null,
+      "angular_dispersion_deg_per_nm": null,
+      "note": "sin(theta_k) >= 1: evanescent cutoff (cannot propagate)",
+      "label": "H2O 1675 nm 峰"
+    },
+    "Band_max": {
+      "wavelength_nm": 1680.0,
+      "sin_theta_k": 1.008,
+      "evanescent": true,
+      "theta_k_deg": null,
+      "angular_dispersion_mrad_per_nm": null,
+      "angular_dispersion_deg_per_nm": null,
+      "note": "sin(theta_k) >= 1: evanescent cutoff (cannot propagate)",
+      "label": "1680 nm 波段上限"
+    }
+  }
+}

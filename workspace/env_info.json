@@ -1,0 +1,32 @@
+{
+  "python": "c:/Users/10679/Desktop/Physics_homework/.venv/Scripts/python.exe",
+  "typst_version": "0.15.2",
+  "typesetter": "typst (python typst package)",
+  "chinese_fonts_available": [
+    "SimSun",
+    "SimHei",
+    "Microsoft YaHei",
+    "Noto Serif SC",
+    "Noto Sans SC",
+    "Source Han Serif SC",
+    "KaiTi",
+    "FangSong",
+    "DengXian"
+  ],
+  "recommended_mpl_fonts": [
+    "Microsoft YaHei",
+    "SimHei",
+    "Noto Sans SC",
+    "SimSun"
+  ],
+  "recommended_typst_body_fonts": [
+    "SimSun",
+    "Noto Serif SC",
+    "Source Han Serif SC"
+  ],
+  "recommended_typst_heading_fonts": [
+    "SimHei",
+    "Microsoft YaHei",
+    "Noto Sans SC"
+  ]
+}
