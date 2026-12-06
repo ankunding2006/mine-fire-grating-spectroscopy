@@ -30,9 +30,9 @@
 
 #set par(
   justify: true,
-  leading: 0.62em,
+  leading: 0.58em,
   first-line-indent: (amount: 2em, all: true),
-  spacing: 0.55em,
+  spacing: 0.50em,
 )
 
 #set heading(numbering: "1.1")
@@ -80,7 +80,7 @@
   #set par(first-line-indent: 0pt, leading: 0.55em)
   #text(font: ("Times New Roman", "SimHei"), size: 8.8pt, weight: "bold")[摘 要：]
   #text(font: ("Times New Roman", "KaiTi"), size: 8.8pt)[
-    针对煤矿采空区及密闭火区早期煤自燃标志气体（#text(font: "Times New Roman")[CO] 报警限值 #text(font: "Times New Roman")[24 ppm]、#text(font: "Times New Roman")[C#sub[2]H#sub[4]] 预警参考限值 #text(font: "Times New Roman")[10 ppm]）在高浓度瓦斯（#text(font: "Times New Roman")[CH#sub[4] \~5000 ppm]）与高温高湿（#text(font: "Times New Roman")[20–60 °C, 40%–95% RH]）背景下难以同步精确识别的工程难题，本文基于交叉型 Czerny-Turner 微型光栅光谱仪物理模型与 HITRAN2020 逐线光谱参数，在 #text(font: "Times New Roman")[1550–1680 nm] 近红外短波窗口开展了光栅衍射定位、分辨本领极限、热-湿耦合漂移及物理闭环解混仿真。结果表明：采用 #text(font: "Times New Roman")[600 lines/mm] 光栅与 #text(font: "Times New Roman")[15°] 斜入射构型可消除正入射在 #text(font: "Times New Roman")[1666.67 nm] 处的倏逝截止，实现 #text(font: "Times New Roman")[512] 元 InGaAs 线阵 #text(font: "Times New Roman")[86.83%] 利用率与 #text(font: "Times New Roman")[1550 nm] 自由光谱范围；受 #text(font: "Times New Roman")[25 μm] 狭缝/像元约 #text(font: "Times New Roman")[0.30 nm] 极限限制，满足瑞利判据与 #text(font: "Times New Roman")[C#sub[2]H#sub[4]] 有效信扰比（#text(font: "Times New Roman")[≥20%]）需有效刻线数分别达 #text(font: "Times New Roman")[2768] 与 #text(font: "Times New Roman")[5945]；在 #text(font: "Times New Roman")[55 °C / 90% RH] 严苛工况下，N-BK7 基底热膨胀与 Ciddor 湿空气折射率变化耦合导致 #text(font: "Times New Roman")[+0.348 nm]（#text(font: "Times New Roman")[+1.19 px]）正漂移，而熔融石英基底出现符号反转为 #text(font: "Times New Roman")[−0.024 nm]（部分抵消 #text(font: "Times New Roman")[\~45%] 空气折射率漂移）。进一步构建“环境传感驱动波长重定标 + 非负最小二乘（NNLS）”物理闭环解混架构，在 #text(font: "Times New Roman")[120] 组恶劣工况样本中使 #text(font: "Times New Roman")[CO] 与 #text(font: "Times New Roman")[C#sub[2]H#sub[4]] 反演均方根误差分别由未补偿单峰法的 #text(font: "Times New Roman")[263.93 ppm] 和 #text(font: "Times New Roman")[82.08 ppm] 降至 #text(font: "Times New Roman")[1.37 ppm]（降幅 #text(font: "Times New Roman")[99.48%]）和 #text(font: "Times New Roman")[0.013 ppm]（降幅 #text(font: "Times New Roman")[99.98%]），验证了基础物理先验对矿业智能感知的核心支撑作用。
+    针对煤矿采空区及密闭火区早期煤自燃标志气体（#text(font: "Times New Roman")[CO] 报警限值 #text(font: "Times New Roman")[24 ppm]、#text(font: "Times New Roman")[C#sub[2]H#sub[4]] 预警参考限值 #text(font: "Times New Roman")[10 ppm]）在高浓度瓦斯（#text(font: "Times New Roman")[CH#sub[4] \~5000 ppm]）与高温高湿（#text(font: "Times New Roman")[20–60 °C, 40%–95% RH]）背景下难以同步精确识别的工程难题，本文基于交叉型 Czerny-Turner 微型光栅光谱仪的物理模型和 HITRAN2020 逐线光谱参数，在#text(font: "Times New Roman")[1550–1680 nm]近红外短波窗口开展了光栅衍射定位、分辨本领极限、热-湿耦合漂移及物理闭环解混仿真。研究发现：使用#text(font: "Times New Roman")[600 lines/mm]光栅结合#text(font: "Times New Roman")[15°]斜入射的方式可以在#text(font: "Times New Roman")[1666.67 nm]位置避免正入射时出现的倏逝截止现象，实现 #text(font: "Times New Roman")[512] 元 InGaAs 线阵 #text(font: "Times New Roman")[86.83%] 利用率与 #text(font: "Times New Roman")[1550 nm] 自由光谱范围；受 #text(font: "Times New Roman")[25 μm] 狭缝/像元约 #text(font: "Times New Roman")[0.30 nm] 极限限制，满足瑞利判据与 #text(font: "Times New Roman")[C#sub[2]H#sub[4]] 有效信扰比（#text(font: "Times New Roman")[≥20%]）需有效刻线数分别达 #text(font: "Times New Roman")[2768] 与 #text(font: "Times New Roman")[5945]；在#text(font: "Times New Roman")[55 °C / 90% RH]这种严格的条件下，N-BK7材质的光学基底会因为热膨胀和湿空气中折射率的变化而产生#text(font: "Times New Roman")[+0.348 nm]（#text(font: "Times New Roman")[+1.19 px]）的正向漂移；而在熔融石英基底上，则会出现相反的现象，即符号反转为#text(font: "Times New Roman")[−0.024 nm]（部分抵消 #text(font: "Times New Roman")[\~45%] 空气折射率漂移）。进一步建立“环境传感驱动的波长重新校正加上非负最小二乘（NNLS）”的物理闭合解构模型，在#text(font: "Times New Roman")[120]组恶劣工况样本中使用反演方法后，#text(font: "Times New Roman")[CO] 与 #text(font: "Times New Roman")[C#sub[2]H#sub[4]]的均方根误差从原来的#text(font: "Times New Roman")[263.93 ppm] 和 #text(font: "Times New Roman")[82.08 ppm]降到了现在的#text(font: "Times New Roman")[1.37 ppm]（降幅 #text(font: "Times New Roman")[99.48%]）和 #text(font: "Times New Roman")[0.013 ppm]（降幅 #text(font: "Times New Roman")[99.98%]），验证了基础物理学原理在矿业智能化感知中的核心支持作用。
   ]
   #v(0.2em)
   #text(font: ("Times New Roman", "SimHei"), size: 8.8pt, weight: "bold")[关键词：]
@@ -120,25 +120,25 @@
 
 = 引言与矿用微型光栅光谱仪研究进展
 
-煤炭自然发火是矿井重大灾害之一，采空区及密闭火区在低温氧化阶段会依次释放一氧化碳（#text(font: "Times New Roman")[CO]）与乙烯（#text(font: "Times New Roman")[C#sub[2]H#sub[4]]）等标志气体#super[[1]]。依据《煤矿安全规程》（2025年修订）及 AQ 2031-2011 标准#super[[3]]，井下 #text(font: "Times New Roman")[CO] 最高允许浓度为 #text(font: "Times New Roman")[24 ppm]，第 278 条更强制规定封闭火区必须检测 #text(font: "Times New Roman")[CH#sub[4]]、#text(font: "Times New Roman")[O#sub[2]]、#text(font: "Times New Roman")[CO]、#text(font: "Times New Roman")[CO#sub[2]]、#text(font: "Times New Roman")[C#sub[2]H#sub[4]] 与 #text(font: "Times New Roman")[C#sub[2]H#sub[2]]。然而，传统束管色谱系统（如 ZS32F/JSG8 地面检测下限约 #text(font: "Times New Roman")[0.5 ppm]）存在采样管路长、响应滞后数十分钟及水汽冷凝堵塞等缺陷#super[[1]]，亟需发展本安防爆、多组分同步原位监测的井下光学/光谱传感装备。
+煤炭自燃是矿井里一个很大的问题，在开采后的空区内或者封闭的火灾区域，初期低温氧化过程中会先后释放出一氧化碳（#text(font: "Times New Roman")[CO]）和乙烯（#text(font: "Times New Roman")[C#sub[2]H#sub[4]]）这类指示气体#super[[1]]。按照最新的《煤矿安全规程》(2025年版)和AQ 2031-2011标准,#super[[3]] 井下的最高允许浓度是#text(font: "Times New Roman")[CO]#text(font: "Times New Roman")[24 ppm]，第278条明确规定，封闭火区后必须检测#text(font: "Times New Roman")[CH#sub[4]]、#text(font: "Times New Roman")[O#sub[2]]、#text(font: "Times New Roman")[CO]、#text(font: "Times New Roman")[CO#sub[2]]、#text(font: "Times New Roman")[C#sub[2]H#sub[4]] 与 #text(font: "Times New Roman")[C#sub[2]H#sub[2]]。然而，传统束管色谱系统（如 ZS32F/JSG8 地面检测下限约 #text(font: "Times New Roman")[0.5 ppm]）存在采样管路长、响应滞后数十分钟及水汽冷凝堵塞等缺陷#super[[1]]，亟需发展本安防爆、多组分同步原位监测的井下光学/光谱传感装备。
 
-近二十年来，中国矿业大学等国内矿山光学研究团队在井下光栅与光谱传感领域积累了深厚基础。李辉等（2006）#super[[4]]系统分析了矿井光谱吸收型光纤气体传感器遵循的 Beer–Lambert 定律及石英光纤低损耗传输窗口（#text(font: "Times New Roman")[0.8–1.7 μm]）与气体中红外基频吸收带（#text(font: "Times New Roman")[4–10 μm]）的波段失配问题，指出矿用光纤气体检测需依托近红外泛频吸收与长光程差分光路。随后，中国矿业大学方新秋团队在 #text(font: "Times New Roman")[1510–1590 nm] 波段成功推进了无源本安光纤布拉格光栅（FBG）井下工程化：邢晓鹏（2017）#super[[5]]研制了双光栅温补式 FBG 钻孔应力计并应用于沙曲矿高瓦斯突出煤层；梁敏富（2019）#super[[6]]构建了煤矿开采多参量 FBG 智能感知理论（栅长 #text(font: "Times New Roman")[10 mm]、温敏 #text(font: "Times New Roman")[11.701 pm/°C]、波分/空分混合复用），在阳煤一矿、沙曲矿与隆德矿实现工业化应用，并明确指出了海量光学监测数据向智能融合算法深化的迫切需求。在矿井气体光谱检测方向，田富超（2019）#super[[7]]开展了采空区火灾气体傅里叶变换红外（FTIR）在线分析；梁运涛等（2021）#super[[1,2]]系统综述了煤自燃预警技术并提出了双通道 NDIR 温度漂移补偿方法；中国矿业大学团队近年亦在超连续光源多通池光谱（#text(font: "Times New Roman")[1.43–1.45 μm]）、光频梳 FTIR 及光栅光谱仪消高级衍射专利（CN103698294B、CN112362161A）方面持续探索#super[[9]]。此外，清华大学袁宏永等（2026）#super[[8]]针对 #text(font: "Times New Roman")[CH#sub[4]] 在 #text(font: "Times New Roman")[1653.7 nm] 的吸收特征，研制了基于有源光栅激发的两段式 DFB 激光芯片（边模抑制比 #text(font: "Times New Roman")[>45 dB]），结合 #text(font: "Times New Roman")[60–70 °C] 非制冷单向控温与内置标准气室实时自锁波（精度 #text(font: "Times New Roman")[\<10 pm]），累计稳定运行近 #text(font: "Times New Roman")[80,000 h]。
+近二十年来，中国矿业大学和其他国内矿山研究团队在井下的光栅和光谱传感技术上做了很多工作，积累了丰富的经验。李辉等（2006）#super[[4]]系统分析了矿井光谱吸收型光纤气体传感器遵循的 Beer–Lambert 定律及石英光纤低损耗传输窗口（#text(font: "Times New Roman")[0.8–1.7 μm]）与气体中红外基频吸收带（#text(font: "Times New Roman")[4–10 μm]）的波段失配问题，指出矿用光纤气体检测需依托近红外泛频吸收与长光程差分光路。随后，中国矿业大学方新秋团队在 #text(font: "Times New Roman")[1510–1590 nm] 波段成功推进了无源本安光纤布拉格光栅（FBG）井下工程化：邢晓鹏（2017）#super[[5]]研制了双光栅温补式 FBG 钻孔应力计并应用于沙曲矿高瓦斯突出煤层；梁敏富（2019）#super[[6]]构建了煤矿开采多参量 FBG 智能感知理论（栅长 #text(font: "Times New Roman")[10 mm]、温敏 #text(font: "Times New Roman")[11.701 pm/°C]、波分/空分混合复用），在阳煤一矿、沙曲矿与隆德矿实现工业化应用，并明确指出了海量光学监测数据向智能融合算法深化的迫切需求。在矿井气体光谱检测方面，田富超在2019年进行了关于采空区火灾气体的傅里叶变换红外（FTIR）在线分析的研究#super[[7]]；梁运涛等人在2021年的研究中，详细总结了煤炭自燃的预警技术，并提出了一种双通道NDIR温度漂移补偿的方法#super[[1,2]]；中国矿业大学的团队最近也在研究超连续光源多通池光谱（#text(font: "Times New Roman")[1.43–1.45 μm]），以及光频梳 FTIR 和光栅光谱仪消高级衍射专利（包括 CN103698294B 和 CN112362161A）方面做了不少工作#super[[9]]。另外，清华大学的袁宏永等人在2026年#super[[8]]针对#text(font: "Times New Roman")[CH#sub[4]]在#text(font: "Times New Roman")[1653.7 nm]中的吸收特性，他们开发了一种基于有源光栅激发的双段DFB激光芯片（边模抑制比 #text(font: "Times New Roman")[>45 dB]）。这种设计结合了非制冷单向控温技术#text(font: "Times New Roman")[60–70 °C]和内置的标准气室进行实时自锁定波长控制（精度 #text(font: "Times New Roman")[\<10 pm]），累计稳定运行接近#text(font: "Times New Roman")[80,000 h]。
 
-尽管上述进展显著，现有技术仍存在明确机制分野与研究缺口：（1）FBG 依靠纤芯周期折射率调制反射窄带布拉格波长以感知应力/温度，无法直接获取气体分子吸收指纹；（2）TDLAS/DFB 芯片受限于单激光器窄调谐范围（仅数纳米），难以同步覆盖 #text(font: "Times New Roman")[CO] 与 #text(font: "Times New Roman")[C#sub[2]H#sub[4]] 宽带多组分特征；（3）面向井下高温高湿（#text(font: "Times New Roman")[20–50 °C]、#text(font: "Times New Roman")[40%–95% RH]，火区近端可达 #text(font: "Times New Roman")[60 °C]）与高浓度甲烷（#text(font: "Times New Roman")[\~5000 ppm]）背景的**微型色散光栅光谱仪**（交叉型 Czerny-Turner + InGaAs 线阵），其几何衍射极限、有限通光宽度引起的分辨本领退化，以及基底热膨胀与湿空气折射率耦合漂移机理尚缺乏定量的物理闭环建模。
+虽然这些进展挺不错，但当前的技术还是有一些不足。（1）光纤布拉格光栅(FBG)主要通过调节纤芯的周期性折射率来反射特定波长的光线来检测应变或温度变化，但它不能直接探测到气体分子的吸收特征；（2）TDLAS/DFB芯片因为单激光器的窄调谐范围（只有几纳米），很难同时涵盖#text(font: "Times New Roman")[CO] 与 #text(font: "Times New Roman")[C#sub[2]H#sub[4]]宽带内的多种气体成分；（3）面向井下高温高湿（#text(font: "Times New Roman")[20–50 °C]、#text(font: "Times New Roman")[40%–95% RH]，火区近端可达 #text(font: "Times New Roman")[60 °C]）与高浓度甲烷（#text(font: "Times New Roman")[\~5000 ppm]）背景的**微型色散光栅光谱仪**（交叉型 Czerny-Turner + InGaAs 线阵），其几何衍射极限、有限通光宽度引起的分辨本领退化，以及基底热膨胀与湿空气折射率耦合漂移机理尚缺乏定量的物理闭环建模。
 
-为此，本文选取 #text(font: "Times New Roman")[1550–1680 nm]（中心 #text(font: "Times New Roman")[1615 nm]）作为矿用近红外短波工作窗口。该波段同时满足四重物理约束：第一，完整覆盖 #text(font: "Times New Roman")[CO] 二次泛频（#text(font: "Times New Roman")[3←0]，主峰 #text(font: "Times New Roman")[1568.037 nm]）、#text(font: "Times New Roman")[C#sub[2]H#sub[4]] #text(font: "Times New Roman")[ν#sub[5]+ν#sub[9]] 组合带 Q 支（#text(font: "Times New Roman")[1625.000 nm]）与 #text(font: "Times New Roman")[CH#sub[4]] #text(font: "Times New Roman")[2ν#sub[3]] 强吸收带（#text(font: "Times New Roman")[1650.958 / 1653.729 nm]）；第二，完全处于标准热电制冷型 InGaAs 线阵探测器的高响应区间（截止波长 #text(font: "Times New Roman")[\~1700 nm]）#super[[10]]；第三，严格位于石英光纤低损耗传输窗口（#text(font: "Times New Roman")[0.8–1.7 μm]）内，兼容矿井全光传输网络#super[[4,6]]；第四，位于 Ciddor（1996）湿空气折射率公式的有效区间（#text(font: "Times New Roman")[230–1690 nm]）内#super[[11]]。以下基于 HITRAN2020 数据库#super[[12,13]]与光学衍射理论，定量揭示该波段微型光栅光谱仪的三大物理限制及智能补偿路径。
+因此，本文选择了#text(font: "Times New Roman")[1550–1680 nm]（中心 #text(font: "Times New Roman")[1615 nm]）作为矿用近红外短波的工作窗口。这个波段满足四个物理条件：首先是第一个条件，完整覆盖了 #text(font: "Times New Roman")[CO] 二次泛频组合带 （#text(font: "Times New Roman")[3←0]，主峰 #text(font: "Times New Roman")[1568.037 nm]）、#text(font: "Times New Roman")[C#sub[2]H#sub[4]] #text(font: "Times New Roman")[ν#sub[5]+ν#sub[9]] 组合带 Q 支 （#text(font: "Times New Roman")[1625.000 nm]）与 #text(font: "Times New Roman")[CH#sub[4]] #text(font: "Times New Roman")[2ν#sub[3]] 强吸收带 （#text(font: "Times New Roman")[1650.958 / 1653.729 nm]）；第二个关键点是，这个设备完全工作在标准热电制冷型InGaAs线阵探测器的高响应区域（截止波长 #text(font: "Times New Roman")[\~1700 nm]）#super[[10]]；第三，它正好落在石英光纤的低损耗传输范围内（#text(font: "Times New Roman")[0.8–1.7 μm]），能够与矿井里的全光传输网络完美兼容#super[[4,6]]；第四，这个数据落在Ciddor（1996）湿空气折射率公式适用的范围内（#text(font: "Times New Roman")[230–1690 nm]）#super[[11]]。根据HITRAN2020数据库#super[[12,13]]和光学衍射理论，我们定量分析了这个波段内微型光栅光谱仪面临的三大物理限制，并探讨了相应的智能补偿方法。
 
 = 光栅衍射建模与标志气体谱线定量定位
 
 == 斜入射 Czerny-Turner 衍射方程与色散映射
 
-对于刻线密度为 $G = 600" lines/mm"$（光栅常数 $d_0 = 1/G = 1666.667" nm"$）的反射式平面闪耀光栅，在折射率为 $n_("air")$ 的井下空气介质中，入射角为 $theta_i$、$k$ 级衍射角为 $theta_k$ 的一般光栅方程为：
+在刻线密度为$G = 600" lines/mm"$（光栅常数 $d_0 = 1/G = 1666.667" nm"$）的反射式平面闪耀光栅上，当它处于折射率是$n_("air")$的空气中时，入射角是$theta_i$、$k$，级衍射角是$theta_k$时，一般光栅方程是这样的：
 $ d (sin theta_i + sin theta_k) = (k lambda_("vac"))/(n_("air")(T, "RH", P)) $ <eq:grating>
-其中 $lambda_("vac")$ 为真空波长。在经典正入射构型（$theta_i = 0^degree$，$k = +1$）下，式（@eq:grating）简化为 $sin theta_1 = lambda / d_0$。当 $lambda >= d_0 = 1666.67" nm"$ 时，$sin theta_1 >= 1$，衍射波转变为沿光栅表面衰减的倏逝波而无法出射。对于工作波段上限附近的 $"H"_2"O"$ 强线（$1675.494" nm"$，$sin theta_1 = 1.0053$）及 $1666.67"–"1680" nm"$ 区间（$sin theta_1$ 达 $1.0080$），正入射构型将发生严格截止，且 $1650"–"1666" nm"$ 处的 $"CH"_4$ 谱线因 $theta_1 -> 90^degree$ 而呈现剧烈掠射畸变。
+其中$lambda_("vac")$表示的是真空波长。在经典正入射构型（$theta_i = 0^degree$，$k = +1$）下，式（@eq:grating）简化为 $sin theta_1 = lambda / d_0$。当$lambda >= d_0 = 1666.67" nm"$时，$sin theta_1 >= 1$，衍射波就会转变成在光栅表面逐渐减弱的倏逝波，从而不能从外部观察到。对于工作波段上限附近的 $"H"_2"O"$ 强线（$1675.494" nm"$，$sin theta_1 = 1.0053$）及 $1666.67"–"1680" nm"$ 区间（$sin theta_1$ 达 $1.0080$），正入射构型将发生严格截止，$1650"–"1666" nm"$ 处的 $"CH"_4$ 谱线因为 $theta_1 -> 90^degree$ 的影响而出现了剧烈的扭曲。
 
-采用交叉型 Czerny-Turner 光学结构并引入斜入射角 $theta_i = 15.0^degree$ 后，$k=+1$ 级衍射截止波长由 $lambda_c = d_0(1 + sin 15^degree)$ 扩展至 $2098.03" nm"$，使 $1550"–"1680" nm"$ 全波段均处于稳定的衍射角窗口（$theta_1 in [42.16^degree, 48.52^degree]$）。对式（@eq:grating）求导可得光栅角色散率：
+采用交叉型Czerny-Turner光学结构，并引入斜入射角$theta_i = 15.0^degree$后，$k=+1$ 级衍射截止波长由 $lambda_c = d_0(1 + sin 15^degree)$ 扩展至 $2098.03" nm"$，让 $1550"–"1680" nm"$ 在所有波段都保持在稳定的衍射角度范围内 （$theta_1 in [42.16^degree, 48.52^degree]$）。对式（@eq:grating）求导后可以得到光栅的角色散率：
 $ D_theta(lambda) = (dif theta_k)/(dif lambda) = (k)/(n_("air")  d  cos theta_k) $ <eq:ang_disp>
-令中心波长 $lambda_c = 1615.0" nm"$ 对应聚焦镜（焦距 $f = 100.0" mm"$，$f/4$）光轴方向 $theta_c = 45.250^degree$，则任意波长在 $512$ 元 InGaAs 线阵（像元间距 $p_("pix") = 25 mu"m"$，感光总长 $L_("det") = 12.80" mm"$）焦面上的位置与线色散倒数为：
+让中心波长 $lambda_c = 1615.0" nm"$ 的位置对准聚焦镜（焦距 $f = 100.0" mm"$，$f/4$）的光轴方向 $theta_c = 45.250^degree$，那么，对于任意波长，在$512$元InGaAs线阵的（像元间距 $p_("pix") = 25 mu"m"$，感光总长 $L_("det") = 12.80" mm"$）焦面上的位置与其线色散倒数之间的关系是这样的：
 $ x(lambda) &= f tan(theta_k(lambda) - theta_c), \
   (dif lambda)/(dif x) &= (n_("air")  d  cos theta_k)/(k  f) cos^2(theta_k - theta_c) $ <eq:lin_disp>
 
@@ -155,9 +155,9 @@ $ x(lambda) &= f tan(theta_k(lambda) - theta_c), \
 
 == 自由光谱范围、高级次重叠与像元定量映射
 
-由式（@eq:grating）可知，当短波段 $lambda_2$ 的二级衍射（$k=2$）与工作波段 $lambda_1 in [1550, 1680]" nm"$ 的一级衍射（$k=1$）满足 $2lambda_2 = lambda_1$ 时，二者将具有完全相同的衍射角 $theta_k$ 并混叠至同一探测器像元。由图 @fig1(a) 可见，从 $lambda_(min) = 1550" nm"$ 起算的一级无混叠自由光谱范围 $"FSR"_(k=1) = lambda_(min) = 1550" nm"$（覆盖 $1550"–"3100" nm"$）；而 $k=2$ 级（$775"–"840" nm"$）与 $k=3$ 级（$516.67"–"560" nm"$）短波辐射将直接叠加至本波段内。因此，光路前端必须配置截止波长 $>= 840" nm"$ 的消高级衍射长通滤光片（工程上推荐采用标准 $"LP">= 1100" nm"$ 或 $1500" nm"$ 长通滤光片）。此外，若将 $1550"–"1680" nm"$ 辐射自身作为 $k=2$ 级考察，其对应 $k lambda = 3100"–"3360" nm"$，在 $d_0=1666.67" nm"$、$theta_i=15^degree$ 下 $sin theta_2 in [1.601, 1.757] > 1$，属于严格倏逝波，不会产生带内自混叠。
+由式（@eq:grating）可知，当短波段的二级衍射$lambda_2$和工作波段的一级衍射（$k=2$）$lambda_1 in [1550, 1680]" nm"$符合特定条件（$k=1$）$2lambda_2 = lambda_1$时，两者会以完全相同的衍射角度$theta_k$落在同一个探测器像素上并产生重叠。从图@fig1(a)可以看出，一级无混叠自由光谱范围是从$lambda_(min) = 1550" nm"$开始的，一直持续到$"FSR"_(k=1) = lambda_(min) = 1550" nm"$（覆盖 $1550"–"3100" nm"$）；而在这个波段里，$k=2$级、（$775"–"840" nm"$）与 $k=3$级和（$516.67"–"560" nm"$）级的短波辐射会直接叠加在一起。所以，光路的前面需要装一个截止波长为$>= 840" nm"$的消除高阶衍射的长通滤光片（工程上推荐采用标准 $"LP">= 1100" nm"$ 或 $1500" nm"$ 长通滤光片）。另外，如果把$1550"–"1680" nm"$辐射单独拿出来看，当作$k=2$级来评估的话，它就对应着$k lambda = 3100"–"3360" nm"$，在 $d_0=1666.67" nm"$、$theta_i=15^degree$ 条件下 $sin theta_2 in [1.601, 1.757] > 1$，信号是严格瞬态的，不会出现带内自混叠现象。
 
-图 @fig1(b) 与表 @tab1 给出了各标志气体与主要干扰峰在 $512$ 元 InGaAs 线阵上的定量定位结果。全波段有效成像跨度为 $11.114" mm"$（像元索引 $39.47"–"484.03$，共 $444.55$ 个像元），探测器阵列利用率达 $86.83\%$，左右分别留有 $1.00" mm"$（$tilde.op 40" px"$）与 $0.69" mm"$（$tilde.op 27.5" px"$）安装与热漂移冗余裕度。由于 $cos theta_k$ 随波长增大而减小，线色散倒数由 $1550" nm"$ 处的 $12.319" nm/mm"$（$0.308" nm/px"$）单调降至 $1680" nm"$ 处的 $11.004" nm/mm"$（$0.275" nm/px"$），中心 $1615" nm"$ 处约为 $0.293" nm/px"$。
+图@fig1(b)和表@tab1 展示了各种标志气体以及主要干扰峰在$512$元InGaAs线阵上的定量定位情况。全波段的有效成像范围是$11.114" mm"$（像元索引 $39.47"–"484.03$，共 $444.55$ 个像元），探测器的使用率达到了$86.83\%$，两边各留出了$1.00" mm"$（$tilde.op 40" px"$）与 $0.69" mm"$（$tilde.op 27.5" px"$）的空间用于安装和应对热漂移带来的影响。因为随着波长的增加，$cos theta_k$ 会逐渐减少，线色散倒数在$1550" nm"$位置时是$12.319" nm/mm"$（$0.308" nm/px"$），然后逐渐降到$1680" nm"$位置时变成了$11.004" nm/mm"$（$0.275" nm/px"$），中心 $1615" nm"$ 处约为 $0.293" nm/px"$。
 
 #figure(
   table(
@@ -184,12 +184,12 @@ $ x(lambda) &= f tan(theta_k(lambda) - theta_c), \
 
 == 多缝衍射强度分布与仪器线型函数（ILS）
 
-便携式矿用光谱仪常通过缩减光栅通光宽度 $W = N d_0$ 来压缩体积，但这会直接受制于多缝夫琅禾费衍射本领极限。$N$ 条等间距狭缝在焦面上的归一化衍射光强分布为：
+便携式矿用光谱仪为了缩小体积，通常会减小光栅的通光宽度$W = N d_0$，但这样做有个限制，那就是容易受到多缝夫琅禾费衍射能力的极限影响。$N$ 表示，在焦面处，由等间距狭缝产生的归一化衍射光强分布是这样的：
 $ I(theta) = I_0 ( (sin beta)/(beta) )^2 ( (sin(N gamma))/(N sin gamma) )^2 $ <eq:multislit>
-其中 $beta = (pi a / lambda)(sin theta_i + sin theta)$ 为单缝衍射因子，$gamma = (pi d / lambda)(sin theta_i + sin theta)$ 为多缝干涉因子。由瑞利判据，当 $lambda + Delta lambda_R$ 的主极大恰好落在 $lambda$ 的第一极小（$N Delta gamma = pi$）时，光栅理论分辨本领及瑞利分辨极限为：
+其中$beta = (pi a / lambda)(sin theta_i + sin theta)$是单缝衍射的因子，$gamma = (pi d / lambda)(sin theta_i + sin theta)$是多缝干涉的因子。根据瑞利判据，当光源的第一级主极大刚好对准衍射光栅的第二级零级极小时，光栅的分辨能力以及瑞利分辨率就是这样的。具体来说，$lambda + Delta lambda_R$ 的主极大正好落在 $lambda$ 的第一极小（$N Delta gamma = pi$）时，这就是它们之间的关系：
 $ R_("Rayleigh") = (lambda)/(Delta lambda_R) = k N, quad quad Delta lambda_R = (lambda)/(k N) $ <eq:rayleigh>
 
-在实际微型光谱仪中，最终观测光谱由真实高分辨分子透射谱（基于 HITRAN2020 逐线 Voigt 线型及 Ben Fathallah 等（2024）#super[[14]]报道的 $"C"_2"H"_4 nu_5+nu_9$ P/Q/R 支组合带结构，取气体温度 $296" K"$、气压 $1" atm"$、多通池光程 $L=20" m"$）与仪器线型函数（ILS）卷积，并经 $25 mu"m"$ InGaAs 像元积分采样得到。其中 $"ILS"$ 由三部分共同决定：光栅多缝衍射核（半高宽 $Delta lambda_("diff") approx 0.886 lambda / (k N)$）、入射狭缝几何像宽（$w_("slit") = 25 mu"m"$，对应 $Delta lambda_("slit") = w_("slit")dot dif lambda/dif x approx 0.293" nm"$）以及像元矩形积分响应。
+在实际微型光谱仪中，最终观测到的光谱是由真实高分辨分子透射谱决定的。这个谱基于HITRAN2020中的逐线Voigt线型，并结合了Ben Fathallah等（2024）#super[[14]]报道的P/Q/R支组合带结构$"C"_2"H"_4 nu_5+nu_9$，取气体的温度$296" K"$、气压$1" atm"$、以及多通池的光程$L=20" m"$，然后与仪器线型函数(ILS)进行卷积，并通过$25 mu"m"$InGaAs像素进行积分采样获得。其中 $"ILS"$ 受到三个因素的影响：光栅多缝的衍射效果 （半高宽 $Delta lambda_("diff") approx 0.886 lambda / (k N)$）、入射狭缝的宽度 （$w_("slit") = 25 mu"m"$，对应 $Delta lambda_("slit") = w_("slit")dot dif lambda/dif x approx 0.293" nm"$） 以及像素的矩形积分反应。
 
 // 图2跨双栏置顶
 #place(
@@ -204,16 +204,16 @@ $ R_("Rayleigh") = (lambda)/(Delta lambda_R) = k N, quad quad Delta lambda_R = (
 
 == 微弱火灾信号退化、瑞利阈值与狭缝极限
 
-选取矿井典型早期火灾混合气（#text(font: "Times New Roman")[CO = 24 ppm]、#text(font: "Times New Roman")[C#sub[2]H#sub[4] = 15 ppm]、#text(font: "Times New Roman")[CH#sub[4] = 5000 ppm]、高湿 #text(font: "Times New Roman")[H#sub[2]O = 4.46%] 即 #text(font: "Times New Roman")[35 °C / 80% RH]），对比 $N = 1200$（$W=2.0" mm"$）、$4500$（$W=7.5" mm"$）与 $15,000$（$W=25.0" mm"$）三组光栅尺度的退化特征（图 @fig2 及表 @tab2）。
+选择了一个典型的矿井早期火灾样本（#text(font: "Times New Roman")[CO = 24 ppm]、#text(font: "Times New Roman")[C#sub[2]H#sub[4] = 15 ppm]、#text(font: "Times New Roman")[CH#sub[4] = 5000 ppm]、高湿 #text(font: "Times New Roman")[H#sub[2]O = 4.46%] 即 #text(font: "Times New Roman")[35 °C / 80% RH]），然后比较了三个不同尺寸光栅的退化特征$N = 1200$（$W=2.0" mm"$）、$4500$（$W=7.5" mm"$）与 $15,000$（$W=25.0" mm"$）（图 @fig2 及表 @tab2）。
 
-在全局透射谱（图 @fig2(a)）中，$5000" ppm"$ 甲烷的峰值吸收截面（$1.844times 10^(-20)" cm"^2/"mol"$）比 $"CO"$ 主峰（$1.160times 10^(-22)" cm"^2/"mol"$）高出 $2.2$ 个数量级，比 $"C"_2"H"_4$ Q 支（$1.800times 10^(-21)" cm"^2/"mol"$）高出约 $10$ 倍。在 $"CO" 3nu$ 弱吸收窗口（图 @fig2(b)，$24" ppm"$ 净吸光度仅 $1.37times 10^(-4)" AU"$）：当 $N=1200$（$Delta lambda_("eff")=1.217" nm"$）时，$"CO"$ 转动精细峰（间隔 $tilde.op 0.70" nm"$）与邻近 $"H"_2"O"$ 干扰峰（$1566.09" nm"$、$1567.89" nm"$）完全混叠，峰谷比（VPR）高达 $0.995$；提升至 $N=4500$ 时，$"CO"$ $1566.64" nm"$ 与 $1568.78" nm"$ 峰开始分离（纯转动 VPR 降至 $0.358$）；至基准 $N=15,000$ 时，VPR 进一步降至 $0.120$。
+在全球透射谱（图 @fig2(a)）里，$5000" ppm"$ 甲烷的峰值吸收截面（$1.844times 10^(-20)" cm"^2/"mol"$）比 $"CO"$ 主峰（$1.160times 10^(-22)" cm"^2/"mol"$）高出 $2.2$ 个数量级，比$"C"_2"H"_4$Q支（$1.800times 10^(-21)" cm"^2/"mol"$）高出了大约$10$倍。在 $"CO" 3nu$ 弱吸收窗口（图 @fig2(b)，$24" ppm"$ 净吸光度仅 $1.37times 10^(-4)" AU"$）：当 $N=1200$（$Delta lambda_("eff")=1.217" nm"$）时，$"CO"$ 旋转精细峰（间隔 $tilde.op 0.70" nm"$）后，它和旁边的干扰峰$"H"_2"O"$（$1566.09" nm"$、$1567.89" nm"$）完全重合在一起了，峰谷比（VPR）高达 $0.995$；提高到 $N=4500$ 后，$"CO"$ $1566.64" nm"$ 与 $1568.78" nm"$ 的峰就开始分开 （纯转动 VPR 降至 $0.358$）；到基准$N=15,000$的时候，VPR又下降到了$0.120$。
 
-在 $"C"_2"H"_4$ 诊断窗口（图 @fig2(c)），虽然 $"C"_2"H"_4$ Q 支中心（$1625.00" nm"$）与最近邻的 $"CH"_4$ 强线（$1628.07" nm"$）相距 $3.07" nm"$，但当 $N=1200$ 时，仪器展宽拖尾使 $"CH"_4$ 泄漏至 $1625" nm"$ 处的假性吸光度达 $1.207times 10^(-2)" AU"$，而 $15" ppm" "C"_2"H"_4$ 净信号仅 $1.024times 10^(-3)" AU"$，信扰比 $"SIR"_("C"_2"H"_4)$ 低至 $8.48\%$；当 $N$ 增至 $4500$ 与 $15,000$ 时，泄漏背景压低至 $4.665times 10^(-3)" AU"$，$"SIR"_("C"_2"H"_4)$ 升至 $25.98\%$。
+在 $"C"_2"H"_4$ 诊断窗口（图 @fig2(c)），虽然 $"C"_2"H"_4$ Q 支中心（$1625.00" nm"$）与最近邻的 $"CH"_4$ 强线（$1628.07" nm"$）相距 $3.07" nm"$，但当 $N=1200$ 时，仪器展宽会导致信号在$"CH"_4$处的部分泄漏到$1625" nm"$位置，产生假性的吸收峰，强度达到$1.207times 10^(-2)" AU"$，而 $15" ppm" "C"_2"H"_4$ 净信号仅 $1.024times 10^(-3)" AU"$，信扰比 $"SIR"_("C"_2"H"_4)$ 低至 $8.48\%$；当 $N$ 增至 $4500$ 与 $15,000$ 时，泄漏后背景压力从$4.665times 10^(-3)" AU"$，$"SIR"_("C"_2"H"_4)$降到了$25.98\%$。
 
 图 @fig2(d) 连续扫描 $N in [500, 25,000]$ 揭示了微型化设计的两条定量下限与一条物理天花板：
 1. **瑞利分辨下限**：以 $"VPR" <= 0.81$ 为判据，满足 $"CO"$ 转动双线、$"CO–H"_2"O"$ 及 $"CH"_4$ 精细峰全部分离的最小刻线数为 $N_(min,"Rayleigh") = 2768$（对应通光宽度 $W_(min) = 4.61" mm"$）；
-2. **微弱标志气体信扰比下限**：保证 $"C"_2"H"_4$ Q 支 $"SIR" >= 20\%$ 的最小刻线数为 $N_(min,"C"_2"H"_4) = 5945$（$W_(min) = 9.91" mm"$）；
-3. **狭缝与像元极限天花板**：当 $N > 10,000$ 后，纯衍射极限 $Delta lambda_R$ 已降至 $0.16" nm"$ 以下，但系统实际有效分辨率 $Delta lambda_("ILS")$ 渐近收敛于 $tilde.op 0.30" nm"$（$N=15,000$ 时 $Delta lambda_("ILS")=0.299" nm"$、$Delta lambda_("eff")=0.336" nm"$）。这表明单纯增大光栅尺寸至 $W > 15" mm"$ 收益递减，物理瓶颈已由衍射转向 $25 mu"m"$ 狭缝与像元采样宽度。
+2. **微弱标志气体信扰比下限**：确保 $"C"_2"H"_4$ Q 支 $"SIR" >= 20\%$ 上的最小刻度是 $N_(min,"C"_2"H"_4) = 5945$（$W_(min) = 9.91" mm"$） 个；
+3. **狭缝与像元极限天花板**：当$N > 10,000$之后，纯衍射极限$Delta lambda_R$已经降到$0.16" nm"$以下了，但是系统的实际有效分辨率$Delta lambda_("ILS")$逐渐接近并趋于稳定在$tilde.op 0.30" nm"$（$N=15,000$ 时 $Delta lambda_("ILS")=0.299" nm"$、$Delta lambda_("eff")=0.336" nm"$）。这意味着仅仅增加光栅尺寸到$W > 15" mm"$后效果会逐渐减弱，现在遇到的限制已经从衍射变成了狭缝和像素采样的宽度$25 mu"m"$。
 
 #figure(
   table(
@@ -234,12 +234,12 @@ $ R_("Rayleigh") = (lambda)/(Delta lambda_R) = k N, quad quad Delta lambda_R = (
 
 == 基底热膨胀与 Ciddor 湿空气折射率耦合模型
 
-煤矿井下常规环境为 $20"–"50^degree"C"$、$40\%"–"95\%" RH"$，采空区火区近端可达 $60^degree"C"$。以标定参考态（$T_0 = 20^degree"C"$，$"RH"_0 = 40\%$，$P_0 = 101.325" kPa"$，$x_("CO"_2)=450" ppm"$）为基准，当环境温湿度变化时，光栅光学系统受双物理场同步调制：一方面，光栅基底发生线性热膨胀，使光栅常数变为 $d(T) = d_0 [1 + alpha_g (T - T_0)]$，其中 $alpha_g$ 为基底线膨胀系数；另一方面，湿空气密度随温度升高而下降，同时饱和水蒸气压随温度呈指数上升，高湿水汽分子置换干空气分子，依据 Ciddor（1996）湿空气折射率方程#super[[11]]，空气折射率 $n_("air")(T,"RH",P)$ 在高温高湿下显著降低（由 20 °C / 40% RH 的 $1.00026819$ 降至 60 °C / 95% RH 的 $1.00023006$）。
+煤矿井下的常规温度是$20"–"50^degree"C"$、$40\%"–"95\%" RH"$，而在靠近采空区或者火区的地方可能会达到$60^degree"C"$。以标定参考态（$T_0 = 20^degree"C"$，$"RH"_0 = 40\%$，$P_0 = 101.325" kPa"$，$x_("CO"_2)=450" ppm"$）作为基准，当环境温湿度发生变化时，光栅光学系统会受到温度和湿度这两个物理因素的共同影响。具体来说，光栅基底会发生线性热膨胀，使得光栅常数变为 $d(T) = d_0 [1 + alpha_g (T - T_0)]$，其中 $alpha_g$ 是基底线膨胀系数；另一方面，随着温度升高，湿空气的密度会下降，同时饱和水蒸气压以指数形式上升。在高温高湿的情况下，多出来的水分分子会替换掉一部分干空气分子，根据Ciddor（1996）提出的湿空气折射率方程#super[[11]]，这会导致空气的折射率$n_("air")(T,"RH",P)$显著降低（由 20 °C / 40% RH 的 $1.00026819$ 降至 60 °C / 95% RH 的 $1.00023006$）。
 
-在探测器固定像元对应固定衍射角 $theta_k$ 的几何约束下，对式（@eq:grating）进行全微分可得反演真空波长的耦合漂移解析式：
+在探测器上的固定像素要对应固定的衍射角度 $theta_k$ 下，通过对式（@eq:grating）进行全微分可以得到反演出真空波长的耦合漂移解析式：
 $ Delta lambda_("net")(T, "RH") &= Delta lambda_("CTE") + Delta lambda_("air") \
   &approx lambda_0 [ alpha_g (T - T_0) + (n_("air")(T, "RH") - n_("air",0))/(n_("air",0)) ] $ <eq:drift>
-式（@eq:drift）揭示了热膨胀项 $Delta lambda_("CTE") > 0$ 与湿空气折射率项 $Delta lambda_("air") < 0$ 之间的符号竞争机制。本文选取工程中四种典型基底材料进行定量对比#super[[15]]：6061-T6 铝合金（$alpha_g = 23.6times 10^(-6)" K"^(-1)$）、N-BK7 硼硅玻璃（$alpha_g = 7.1times 10^(-6)" K"^(-1)$）、Corning 7980 熔融石英（$alpha_g = 0.52times 10^(-6)" K"^(-1)$）及 SCHOTT ZERODUR Class 1 微晶玻璃（$alpha_g = 0.05times 10^(-6)" K"^(-1)$）。
+式（@eq:drift） 显示了热膨胀项$Delta lambda_("CTE") > 0$和湿空气折射率项$Delta lambda_("air") < 0$之间存在一种符号上的竞争关系。本文选取工程中四种典型基底材料进行定量对比#super[[15]]：6061-T6 铝合金（$alpha_g = 23.6times 10^(-6)" K"^(-1)$）、N-BK7 硼硅玻璃（$alpha_g = 7.1times 10^(-6)" K"^(-1)$）、Corning 7980 熔融石英（$alpha_g = 0.52times 10^(-6)" K"^(-1)$）及 SCHOTT ZERODUR Class 1 微晶玻璃（$alpha_g = 0.05times 10^(-6)" K"^(-1)$）。
 
 // 图3跨双栏置顶
 #place(
@@ -265,12 +265,12 @@ $ Delta lambda_("net")(T, "RH") &= Delta lambda_("CTE") + Delta lambda_("air") \
 
 == 漂移符号反转效应与漏报/误报定量评估
 
-图 @fig3 展示了温湿二维空间中的耦合漂移场与水汽吸收基线。对于 N-BK7 基底（图 @fig3(a)），等漂移线近乎垂直，热膨胀占主导，在 55 °C / 90% RH 下净漂移达 $+0.348" nm"$（$+1.19" px"$）；而对于熔融石英（图 @fig3(b)），由于 $alpha_g$ 极低，Ciddor 湿空气折射率负漂移项（图 @fig3(c)，55 °C / 90% RH 达 $-0.053" nm"$）成为主导，发生**漂移符号反转**，总漂移为 $-0.024" nm"$（$-0.08" px"$）。特别值得关注的是，熔融石英微弱的正热膨胀（$+0.029" nm"$）恰好部分抵消了约 $45\%$ 的负空气折射率漂移，使其在 55 °C / 90% RH 下的净漂移绝对值甚至小于超低膨胀的 ZERODUR（$-0.051" nm"$，$-0.17" px"$）（图 @fig4(a)–(b)）。此外，当 $T > 45^degree"C"$ 且 $"RH" > 80\%$ 时，空气项等值线明显向高湿侧弯曲，反映出饱和水汽摩尔分数 $x_w$（55 °C / 90% RH 达 $14.08\%$，60 °C / 95% RH 达 $18.81\%$）非线性跃升对折射率与水汽背景吸收的放大作用（图 @fig3(d)）。
+图@fig3 显示了在温度和湿度两个维度上的耦合漂移场以及水汽的吸收基线。对于N-BK7基底来说（图 @fig3(a)），等漂移线几乎呈垂直状态，主要是由于热膨胀的影响。在55°C/90%RH的条件下，净漂移量达到了$+0.348" nm"$（$+1.19" px"$）；而对于熔融石英（图 @fig3(b)），由于 $alpha_g$ 极低，Ciddor 湿空气折射率负漂移项（图 @fig3(c)，55 °C / 90% RH 达 $-0.053" nm"$）成为主导，发生了**漂移符号反转**事件，总的漂移量是$-0.024" nm"$（$-0.08" px"$）。特别值得关注的是，熔融石英微弱的正热膨胀（$+0.029" nm"$）恰好部分抵消了约 $45\%$ 的负空气折射率变化，这样在 55 °C / 90% RH 条件下，它的净漂移绝对值甚至小于超低膨胀的 ZERODUR（$-0.051" nm"$，$-0.17" px"$）（图 @fig4(a)–(b)）。另外，当$T > 45^degree"C"$和$"RH" > 80\%$成立时，空气湿度等值线明显偏向高湿的一侧，反映出饱和水汽摩尔分数在某些情况下会以非线性的形式突然增加，这种变化会对折射率和水汽背景吸收产生放大效应。$x_w$（55 °C / 90% RH 达 $14.08\%$，60 °C / 95% RH 达 $18.81\%$）（图 @fig3(d)）
 
-若传感器仍按 20 °C / 40% RH 标定的固定像元位置直接读数，将引发严重的安全误判（图 @fig4(c)–(d) 及表 @tab3）：
-1. **漏报风险**：在 55 °C / 90% RH 下，Al 6061-T6 的 $+1.281" nm"$（$+4.36" px"$）大漂移使 $24" ppm" "CO"$ 表观浓度跌落至 $1.73" ppm"$，$15" ppm" "C"_2"H"_4$ 跌落至 $6.19" ppm"$（已低于 $10" ppm"$ 预警线，发生直接漏报）；N-BK7 上 $"CO"$ 亦跌至 $1.30" ppm"$；
-2. **交叉误报风险**：在零 $"C"_2"H"_4$ 背景下，Al 6061-T6 与 N-BK7 的波长漂移使邻近 $5000" ppm" "CH"_4$ 谱峰滑移进入 $1625" nm"$ 名义像元，在 55 °C / 90% RH 分别产生 $182.58" ppm"$ 和 $145.63" ppm"$ 的虚假 $"C"_2"H"_4$ 误报（45 °C / 90% RH 时 Al 6061-T6 甚至高达 $521.57" ppm"$）；
-3. **高湿 $"H"_2"O"$ 基线干扰**：即便采用熔融石英抑制光学漂移，高湿下 $x_w = 14.08\%$ 的 $"H"_2"O"$ 线翼在 $1625" nm"$ 和 $1568" nm"$ 处的吸光度分别等效于 $11.16" ppm" "C"_2"H"_4$ 和 $1756.6" ppm" "CO"$，说明单纯依靠硬件低膨胀材料无法解决水汽串扰，必须引入多组分光谱解混算法。
+如果传感器还是按照20°C/40%湿度的标准来读取固定的像素值，可能会导致严重的安全误判。（图 @fig4(c)–(d) 及表 @tab3）：
+1. **漏报风险**：在 55 °C / 90% RH 下，Al 6061-T6 在$+1.281" nm"$（$+4.36" px"$）条件下出现了大的波动，导致$24" ppm" "CO"$的表现浓度下降到了$1.73" ppm"$，$15" ppm" "C"_2"H"_4$和$6.19" ppm"$（已低于 $10" ppm"$ 预警线，发生直接漏报）；N-BK7 上 $"CO"$ 亦跌至 $1.30" ppm"$；
+2. **交叉误报风险**：在零$"C"_2"H"_4$条件下，Al 6061-T6和N-BK7的波长漂移导致相邻$5000" ppm" "CH"_4$谱峰移动并进入了名义像元$1625" nm"$，在55°C和90%的湿度条件下，分别产生了$182.58" ppm"$ 和 $145.63" ppm"$的假阳性误报$"C"_2"H"_4$（45 °C / 90% RH 时 Al 6061-T6 甚至高达 $521.57" ppm"$）；
+3. **高湿 $"H"_2"O"$ 基线干扰**：即使使用熔融石英来控制光学漂移，高湿下 $x_w = 14.08\%$ 的 $"H"_2"O"$ 线翼在 $1625" nm"$ 和 $1568" nm"$ 处的吸光度分别等效于 $11.16" ppm" "C"_2"H"_4$ 和 $1756.6" ppm" "CO"$，单纯依赖硬件上的低膨胀材料并不能完全解决水汽串扰的问题，还需要结合多组分光谱解混算法一起使用。
 
 #place(
   bottom + center,
@@ -297,9 +297,9 @@ $ Delta lambda_("net")(T, "RH") &= Delta lambda_("CTE") + Delta lambda_("air") \
 
 == 物理驱动闭环漂移校准与 NNLS 联合解混架构
 
-矿山智能化感知的核心瓶颈在于井下传感环境（温湿度剧烈波动、高瓦斯强背景）与标定条件不一致导致的模型失效。基于第 4 节建立的精确物理前向模型，本文提出“环境传感驱动波长重定标 + 非负最小二乘（NNLS）”物理闭环解混架构，无需对每一种温湿度组合进行海量标定实验：
-1. **实时物理重定标**：利用井下低成本温湿度与气压传感器测得的 $(T, "RH", P)$，实时计算光栅热膨胀周期 $d(T)$ 与 Ciddor 湿空气折射率 $n_("air")(T,"RH",P)$，通过式（@eq:grating）精确重构当前时刻 $512$ 个像元对应的真实真空波长网格 $bold(lambda)_("true")(T,"RH")$；
-2. **物理基矩阵动态投影与 NNLS 解混**：将 HITRAN2020 逐线数据库与 $"C"_2"H"_4$ 组合带标准截面经当前仪器线型卷积并重采样至 $bold(lambda)_("true")(T,"RH")$，构建动态吸收截面基矩阵 $bold(A)_("lib")(T,"RH") in RR^(512 times 4)$（对应 $"CO", "C"_2"H"_4, "CH"_4, "H"_2"O"$ 四组分及线性基线），求解带物理非负约束的凸优化问题：
+矿山智能化感知的关键难题是井下的传感器工作环境与设定标准不一样。井下的温度和湿度变化很大，而且还有强烈的瓦斯存在，这使得预设的模型在实际应用中失效了。在第四节的基础上建立了精确的物理前向模型后，我们提出了一个“环境传感驱动波长重定标+非负最小二乘（NNLS）”的物理闭环解混框架。这样就不用为每种温湿度组合做大量的标定试验了：
+1. **实时物理重定标**：通过井下的低成本温湿度和气压传感器获取的数据$(T, "RH", P)$，可以实时计算出光栅热胀冷缩的变化周期$d(T)$，以及Ciddor湿空气折射率$n_("air")(T,"RH",P)$，通过式（@eq:grating）精确地把当前时刻的$512$个像素转换成真实真空波长的网格$bold(lambda)_("true")(T,"RH")$；
+2. **物理基矩阵动态投影与 NNLS 解混**：将HITRAN2020逐线数据库与$"C"_2"H"_4$结合起来，经过标准截面处理和当前仪器线型卷积后重新采样到$bold(lambda)_("true")(T,"RH")$，构建动态吸收截面基矩阵$bold(A)_("lib")(T,"RH") in RR^(512 times 4)$（对应 $"CO", "C"_2"H"_4, "CH"_4, "H"_2"O"$ 四组分及线性基线）。然后求解一个带有物理非负约束的凸优化问题：
 $ min_(bold(c) >= 0) norm( bold(A)_("obs") - L_("eff")  bold(A)_("lib")(T,"RH")  bold(c) )_2^2 $ <eq:nnls>
 
 // 图5跨双栏置顶
@@ -315,13 +315,13 @@ $ min_(bold(c) >= 0) norm( bold(A)_("obs") - L_("eff")  bold(A)_("lib")(T,"RH") 
 
 == 极端工况解混与多场景消融对比验证
 
-以工程常用且成本可控的 N-BK7 基底（$N=15,000$，$L=20" m"$，单帧噪声 $sigma_A = 1.5times 10^(-5)$ 经 25 帧平均降至 $sigma_A = 3.0times 10^(-6)$）为例，在 55 °C / 90% RH 严苛工况（真值 $"CO"=24" ppm"$、$"C"_2"H"_4=15" ppm"$、$"CH"_4=5000" ppm"$、$"H"_2"O"=14.08\%$）下进行单次反演与 $300$ 次蒙特卡洛测试（图 @fig5(a)–(b)）。单次实测中，物理闭环方案精准剥离了水汽与瓦斯干扰，使残差谱与真实指纹的二阶导数相关系数分别达到 $r_("2nd")("CO") = 0.780$ 与 $r_("2nd")("C"_2"H"_4) = 0.9997$，反演值分别为 $"CO" = 24.12" ppm"$、$"C"_2"H"_4 = 14.98" ppm"$、$"CH"_4 = 5000.00" ppm"$；$300$ 次蒙特卡洛统计均值分别为 $23.94 plus.minus 1.44" ppm"$（CO）与 $15.00 plus.minus 0.015" ppm"$（$"C"_2"H"_4$）。
+以工程常用且成本可控的 N-BK7 基底（$N=15,000$，$L=20" m"$，单帧噪声 $sigma_A = 1.5times 10^(-5)$ 经 25 帧平均降至 $sigma_A = 3.0times 10^(-6)$）为例，在55°C和90%相对湿度的严格条件下，我们进行了一次反演测试，并进行了多次蒙特卡洛测试（真值 $"CO"=24" ppm"$、$"C"_2"H"_4=15" ppm"$、$"CH"_4=5000" ppm"$、$"H"_2"O"=14.08\%$）$300$（图 @fig5(a)–(b)）。在一次实际测试中，物理闭环方案成功地去除了水分和瓦斯的影响，使得残差谱与真实指纹图谱的二阶导数值的相关性分别达到了$r_("2nd")("CO") = 0.780$ 与 $r_("2nd")("C"_2"H"_4) = 0.9997$，而反演得到的结果是$"CO" = 24.12" ppm"$、$"C"_2"H"_4 = 14.98" ppm"$、$"CH"_4 = 5000.00" ppm"$；$300$ 次蒙特卡洛统计均值分别为 $23.94 plus.minus 1.44" ppm"$（CO）与 $15.00 plus.minus 0.015" ppm"$（$"C"_2"H"_4$）。
 
-为检验算法在泛化工况下的鲁棒性并验证物理先验的不可替代性，进一步构建了覆盖 $24$ 组温湿与气体浓度组合、每组 $5$ 次蒙特卡洛采样的 $120$ 组恶劣矿井测试矩阵（图 @fig5(c)–(d) 与表 @tab4）。对比结果清晰揭示了**“无物理校准的纯数据 NNLS”消融实验的灾难性失效**：当未接入热-湿波长重定标而直接采用固定 $20^degree"C"$ 基矩阵进行 NNLS 拟合时，由于基矩阵与实测谱存在约 $0.35" nm"$ 错位，优化器将高浓度 $"CH"_4$ 错配为 $"C"_2"H"_4$，导致 $"C"_2"H"_4$ 反演 RMSE 恶化至 $262.55" ppm"$（误报率 $83.3\%$），同时将 $"CO"$ 吸收完全归零（RMSE $=36.26" ppm"$，漏报率高达 $100\%$）。相比之下，引入物理驱动闭环重定标与 NNLS 联合反演后：
-- $"CO"$ 反演 RMSE 由固定单峰法的 $263.93" ppm"$ 与未校准 NNLS 的 $36.26" ppm"$ 大幅降至 $1.37" ppm"$（降幅分别达 $99.48\%$ 与 $96.22\%$），决定系数 $R^2 = 0.9965$，误报率降至 $0\%$，报警准确率达 $95\%$；
-- $"C"_2"H"_4$ 反演 RMSE 由固定单峰法的 $82.08" ppm"$ 与未校准 NNLS 的 $262.55" ppm"$ 降至 $0.013" ppm"$（降幅分别达 $99.98\%$ 与 $99.99\%$），$R^2 = 0.999999$，实现 $0\%$ 误报与 $0\%$ 漏报（$100\%$ 报警准确率）。
+为了测试算法在各种实际条件下的稳定性，并确认物理知识的重要性，我们需要进行相关的实验和分析，我们构建了一个包含$24$种温度和湿度以及气体浓度组合的测试矩阵，每种组合进行了$5$次蒙特卡洛采样，总共形成了$120$个恶劣矿山环境的测试方案（图 @fig5(c)–(d) 与表 @tab4）。对比结果显示，**“无物理校准的纯数据 NNLS”消融实验的灾难性失效**如果直接用固定的$20^degree"C"$基矩阵来做NNLS拟合而不接入热-湿波长重定标的话，会出现大约$0.35" nm"$的错位，优化器会把高浓度的$"CH"_4$错配成$"C"_2"H"_4$，导致$"C"_2"H"_4$反演RMSE恶化到了$262.55" ppm"$（误报率 $83.3\%$），同时要把 $"CO"$ 完全吸收并将其值设为零，然后再处理 （RMSE $=36.26" ppm"$，漏报率高达 $100\%$）。相比之前的方法，采用物理驱动的闭环重定标结合NNLS联合反演之后：
+- $"CO"$ 反演 RMSE 由固定单峰法的 $263.93" ppm"$ 与未校准 NNLS 的 $36.26" ppm"$ 大幅降至 $1.37" ppm"$（降幅分别达 $99.48\%$ 与 $96.22\%$），决定系数$R^2 = 0.9965$显示效果不错，误报率降到了$0\%$，报警的准确性提高到$95\%$；
+- $"C"_2"H"_4$ 反演 RMSE 由固定单峰法的 $82.08" ppm"$ 与未校准 NNLS 的 $262.55" ppm"$ 降至 $0.013" ppm"$（降幅分别达 $99.98\%$ 与 $99.99\%$），$R^2 = 0.999999$，实现了对 $0\%$ 误报和 $0\%$ 漏报的控制 （$100\%$ 报警准确率）。
 
-上述定量对比表明，基础物理方程（光栅衍射、Ciddor 折射率、Beer–Lambert 定律）并非智能算法的附属背景，而是决定多组分光谱反演在复杂矿井环境下能否收敛至真实物理极小值的核心先验约束。
+上述定量对比显示，基础物理方程（包括光栅衍射、Ciddor 折射率和Beer–Lambert 定律）并不是智能算法的附属部分，而是决定在复杂矿井环境下多组分光谱反演能否准确得出真实物理结果的关键前提。
 
 #figure(
   table(
@@ -343,11 +343,11 @@ $ min_(bold(c) >= 0) norm( bold(A)_("obs") - L_("eff")  bold(A)_("lib")(T,"RH") 
 
 = 结论
 
-本文围绕矿井早期煤自燃标志气体（$"CO"$、$"C"_2"H"_4$）在近红外短波窗口（$1550"–"1680" nm"$）的光栅光谱识别难题，完成了从光学衍射建模、分辨本领极限、温湿耦合漂移机理到物理闭环智能解混的系统仿真研究，主要结论如下：
-1. **斜入射定位与消级次设计**：$600" lines/mm"$ 光栅在 $theta_i=15^degree$ 斜入射下可消除正入射 $1666.67" nm"$ 倏逝截止，将 $1550"–"1680" nm"$ 精确映射至 $512$ 元 InGaAs 线阵（利用率 $86.83\%$，中心色散 $0.293" nm/px"$），并需配合 $>= 840" nm"$ 长通滤光片阻断 $775"–"840" nm"$ 二级衍射混叠；
-2. **分辨率权衡与物理天花板**：满足瑞利分离与 $"C"_2"H"_4$ $20\%$ 信扰比要求的有效总刻线数下限分别为 $N=2768$（$W=4.61" mm"$）与 $N=5945$（$W=9.91" mm"$）；受 $25 mu"m"$ 狭缝/像元限制，系统实际分辨率存在 $tilde.op 0.30" nm"$ 物理上限；
-3. **热-湿漂移反转与材料选型**：高膨胀金属基底（Al 6061-T6）与常规玻璃（N-BK7）在 55 °C / 90% RH 下产生 $+1.281" nm"$ 与 $+0.348" nm"$ 正漂移，引发严重漏报与 $"CH"_4$ 交叉误报；熔融石英因 Ciddor 湿空气折射率主导发生符号反转（$-0.024" nm"$），并部分抵消约 $45\%$ 空气折射率漂移；
-4. **物理驱动智能闭环**：通过温湿传感重定标波长网格并与 NNLS 联合解混，可在中低成本 N-BK7 基底上消除 $99.48\%$（$"CO"$）与 $99.98\%$（$"C"_2"H"_4$）的漂移误差，实现 $100\% "C"_2"H"_4$ 与 $95\% "CO"$ 报警准确率，证明了物理模型驱动与算法融合在矿业智能化监测中的核心价值。
+本文探讨了矿井中早期煤炭自燃标志气体（$"CO"$、$"C"_2"H"_4$）在近红外短波窗口（$1550"–"1680" nm"$）的光栅光谱识别问题。我们从光学衍射建模开始，分析了分辨本领极限，研究了温湿耦合漂移机理，并最终进行了物理闭环智能解混的系统仿真。主要结论是这样的：
+1. **斜入射定位与消级次设计**：$600" lines/mm"$光栅在$theta_i=15^degree$斜入射时可以消除正入射$1666.67" nm"$处的倏逝截止现象，把$1550"–"1680" nm"$精确地对应到$512$元InGaAs线阵（利用率 $86.83\%$，中心色散 $0.293" nm/px"$）上，需要配合使用$>= 840" nm"$长通滤光片来阻挡$775"–"840" nm"$二级衍射产生的混叠现象；
+2. **分辨率权衡与物理天花板**：要满足瑞利分离和$"C"_2"H"_4$ $20\%$信噪比的要求，有效总刻线数的最低值分别是$N=2768$（$W=4.61" mm"$）与 $N=5945$（$W=9.91" mm"$）；由于受到$25 mu"m"$狭缝或像素的限制，系统的实际分辨率有一个物理上的最高限度$tilde.op 0.30" nm"$；
+3. **热-湿漂移反转与材料选型**：高膨胀金属基底（Al 6061-T6）与常规玻璃（N-BK7）在 55 °C / 90% RH 下产生 $+1.281" nm"$ 与 $+0.348" nm"$ 正漂移，引发严重漏报与 $"CH"_4$ 交叉误报；熔融石英在潮湿空气中会发生折射率的符号反转，主要是由Ciddor效应引起的（$-0.024" nm"$）。这种变化能部分抵消大约 $45\%$ 的空气折射率漂移现象；
+4. **物理驱动智能闭环**：通过温湿度传感器调整波长网格，并结合NNLS联合解混技术，在中低预算N-BK7材料上可以消除$99.48\%$（$"CO"$）与 $99.98\%$（$"C"_2"H"_4$）的漂移误差，达到$100\% "C"_2"H"_4$ 与 $95\% "CO"$的报警准确率。这证明了物理模型和算法融合在矿业智能化监测中的重要作用。
 
 // 参考文献（严格 GB/T 7714，仅引用核实文献）
 #heading(level: 1, numbering: none)[参考文献]
@@ -390,5 +390,5 @@ def recalibrate_and_unmix(A_obs, T_C, RH_pct, alpha_g, L_m):
     c_hat, _ = nnls(L_m * A_lib, A_obs)
     return c_hat  # [CO, C2H4, CH4, H2O, baseline...]
 ```
-2. **交互式仿真器使用说明（`output/grating_simulator.html`）**：该文件为纯静态单文件 HTML5/JavaScript 交互工具，无需联网或后端服务，使用现代浏览器直接打开即可运行。界面支持实时调节光栅刻线密度与有效刻线数 $N$、基底材料（6061-T6 铝合金、N-BK7、熔融石英、ZERODUR）、井下温湿度 $(T, "RH")$ 及气体浓度 $("CO", "C"_2"H"_4, "CH"_4)$，动态对比真实光谱、退化卷积谱与物理闭环 NNLS 反演误差。
+2. **交互式仿真器使用说明（`output/grating_simulator.html`）**：这个文件是一个独立的静态HTML5和JavaScript的小工具，不需要上网或者后台服务，只要用最新的浏览器打开就能用了。界面可以实时调整光栅刻线的密度和有效刻线数$N$，支持使用6061-T6铝合金、N-BK7、熔融石英和ZERODUR等基底材料，还能监测井下的温湿度$(T, "RH")$及气体浓度$("CO", "C"_2"H"_4, "CH"_4)$。它可以动态对比真实光谱、退化卷积谱与物理闭环NNLS反演误差。
 ]
